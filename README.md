@@ -1,11 +1,11 @@
 <div align="center">
   <h1>SOSPA-PLD</h1>
-  
-  <h3>[NeurIPS 2026] Beyond Chamfer Distance: Granular Order-aware Evaluation Metric For Online Mapping </h3>
-  
-  [![arXiv](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)](https://arxiv.org/abs/2605.22578)
-  
-  <img src="./resources/high_level_example.png" width="950px">
+
+  <h3>[NeurIPS 2026] Beyond Chamfer Distance: Granular Order-aware Evaluation Metric for Online Mapping</h3>
+
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.22578-b31b1b.svg)](https://arxiv.org/abs/2605.22578)
+
+  <img src="./resources/high_level_example.png" alt="SOSPA-PLD overview" width="950">
 </div>
 
 # sospa_eval
@@ -54,16 +54,15 @@ from sospa_eval import (
 ## Package Boundaries
 
 - `plugin-sospa` / `sospa_eval` owns SOSPA, PLD, Chamfer, Fréchet, interpolation,
-    instance matching, and the framework-free evaluator class.
+  instance matching, and the framework-free evaluator class.
 - The framework-specific glue for the main training/evaluation stack remains in
-    the parent repository, not in this package.
+  the parent repository, not in this package.
 
 ## Tests
 
 ```bash
 cd plugin-sospa && python -m unittest discover -s sospa_eval/test -t .
 ```
-
 
 ## Running LightVectorEvaluate With SOSPA
 
@@ -166,13 +165,16 @@ print(result["divider"]["PLD_loc"])
 ```
 
 ## Citation
+
 If you find this work useful in your research, then you can cite as follows.
-```
-@InProceedings{lehocine2026sospa,
-    author    = {Chouaib Bencheikh Lehocine, Adam Lilja, Junsheng Fu, Lars Hammarstrand},
-    title     = {Beyond Chamfer Distance: Granular Order-aware Evaluation Metric For Online Mapping},
-    archivePrefix={arXiv},
-    url={https://arxiv.org/abs/2605.22578}, 
-    year      = {2026},
+
+```bibtex
+@inproceedings{
+lehocine2026beyond,
+title={Beyond Chamfer Distance: Granular Order-aware Evaluation Metric For Online Mapping},
+author={Chouaib Bencheikh Lehocine and Adam Lilja and Junsheng Fu and Lars Hammarstrand},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track},
+year={2026},
+url={https://openreview.net/forum?id=OFy3tWBIVi}
 }
 ```
